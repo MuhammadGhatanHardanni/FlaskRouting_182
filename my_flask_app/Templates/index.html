@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask Routing - Input</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <form action = "http://127.0.0.1:5000/index" method = "post"></form>
+    <div class="container">
+        <h2>Input Data</h2>
+        <form method="POST">
+            <label for="username">Masukkan Nama Anda:</label>
+            <input type="text" id="username" name="username" placeholder="Ketik di sini..." required>
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+</body>
+</html>
